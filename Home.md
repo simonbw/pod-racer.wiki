@@ -10,6 +10,14 @@ Each engine is attached to the pod via a rope.
 The engines are connected to each other via energy couplings.
 The two main controls of the racer are engine throttles and flaps.
 
+### Aerodynamics
+
+We want to simulate aerodynamics on racers. The aerodynamics will 
+
+### Damage
+
+Crashing into stuff hurts.
+
 ### Tracks
 
 Tracks will be a series of waypoints.
@@ -24,7 +32,15 @@ Each stick will control the throttle of the engines while the triggers control t
 
 ### AI
 
+Players will be able to compete against computer-controlled
 
-### Aerodynamics
+### HUD
 
-Stuff.
+The goal is to keep the HUD as minimal as possible.
+If information can be displayed in the game world, we will prefer to do that.
+
+### Graphics
+
+We want to compare a few different graphics styles.
+We will likely start with a minimalistic vector art style.
+Particle effects will be important.
