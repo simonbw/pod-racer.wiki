@@ -12,7 +12,7 @@ The two main controls of the racer are engine throttles and flaps.
 
 ### Aerodynamics
 
-We want to simulate aerodynamics on racers. The aerodynamics will 
+We want to simulate aerodynamics on racers. Aerodynamics will affect steering, braking, and the feel of the racers.
 
 ### Damage
 
@@ -23,7 +23,7 @@ Crashing into stuff hurts. Colliding with environmental objects or other racers 
 Tracks will be a series of waypoints.
 A racer completes a lap after reaching each waypoint in sequence then reaching the starting waypoint again.
 
-To make tracks more interesting
+To make tracks more interesting, we'll add obstacles and shortcuts.
 
 ### Controls
 
