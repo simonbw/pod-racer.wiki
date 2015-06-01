@@ -16,7 +16,7 @@ We want to simulate aerodynamics on racers. The aerodynamics will
 
 ### Damage
 
-Crashing into stuff hurts.
+Crashing into stuff hurts. Colliding with environmental objects or other racers will damage your pod and engines, making them less effective. They might even explode.
 
 ### Tracks
 
