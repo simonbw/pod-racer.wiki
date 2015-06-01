@@ -44,3 +44,7 @@ If information can be displayed in the game world, we will prefer to do that.
 We want to compare a few different graphics styles.
 We will likely start with a minimalistic vector art style.
 Particle effects will be important.
+
+### Multiplayer
+
+Stretch goal. Play with buddies over the network.
