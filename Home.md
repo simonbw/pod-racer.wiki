@@ -32,7 +32,7 @@ Each stick will control the throttle of the engines while the triggers control t
 
 ### AI
 
-Players will be able to compete against computer-controlled
+Players will be able to compete against computer-controlled racers in at least one game mode.
 
 ### HUD
 
