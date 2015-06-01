@@ -37,7 +37,7 @@ Players will be able to compete against computer-controlled racers in at least o
 ### HUD
 
 The goal is to keep the HUD as minimal as possible.
-If information can be displayed in the game world, we will prefer to do that.
+We want to display information as a part of the game world whenever we can.
 
 ### Graphics
 
